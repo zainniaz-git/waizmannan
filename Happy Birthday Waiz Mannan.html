@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy Birthday Waiz Mannan!</title>
+<meta name="claude:search" content="A comic-book style birthday page for Waiz Mannan, 20 December 2026. Tap to play a synthesized birthday tune, watch a countdown, see hero stats, blow out the candles on a cake and get confetti. Looks like a pop-art superhero comic with halftone dots, speech bubbles and POW! bursts. Also a birthday card or greeting site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" defer></script>
+<style>
+:root{--y:#ffd400;--r:#ff2e4d;--b:#1e6bff;--g:#19c37d;--paper:#fff3cf;--card:#fff;--text:#111;--line:#111;--dot:rgba(30,107,255,.22);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1b1740;--card:#2a2560;--text:#fff;--line:#ffd400;--dot:rgba(255,255,255,.1)}}
+:root[data-theme="dark"]{--paper:#1b1740;--card:#2a2560;--text:#fff;--line:#ffd400;--dot:rgba(255,255,255,.1)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Comic Neue','Comic Sans MS',cursive,sans-serif;font-weight:700;color:var(--text);background:radial-gradient(var(--dot) 1.6px,transparent 1.8px) 0 0/14px 14px,var(--paper);overflow-x:hidden}
+.bang{font-family:Bangers,Impact,'Arial Black',sans-serif;letter-spacing:.04em;font-weight:400}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+.word{position:fixed;z-index:60;pointer-events:none;font-family:Bangers,Impact,sans-serif;font-size:2.6rem;color:var(--r);-webkit-text-stroke:2px #111;paint-order:stroke fill;text-shadow:3px 3px 0 #111;animation:wd .8s ease-out forwards}
+@keyframes wd{0%{transform:translate(-50%,-50%) scale(.2) rotate(-15deg);opacity:1}40%{transform:translate(-50%,-70%) scale(1.3) rotate(8deg)}100%{transform:translate(-50%,-150%) scale(1) rotate(-5deg);opacity:0}}
+.mute{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;z-index:70;width:48px;height:48px;border-radius:50%;border:4px solid #111;background:var(--y);color:#111;font-size:1.1rem;cursor:pointer;box-shadow:3px 3px 0 #111;display:none}
+.mute.show{display:grid;place-items:center}
+.mute .on{display:none}.mute.playing .on{display:inline-block}.mute.playing .off{display:none}
+.cover{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 18px 40px;color:#111;background:repeating-conic-gradient(var(--y) 0 9deg,#ffe766 9deg 18deg);border-bottom:8px solid #111;overflow:hidden}
+.issue{background:#111;color:#fff;padding:6px 16px;font-size:clamp(.85rem,3.4vw,1.1rem);transform:rotate(-2deg);margin-bottom:14px;animation:pop .6s both}
+h1{margin:0;line-height:.9;font-size:clamp(3.2rem,17vw,8rem);color:#fff;-webkit-text-stroke:3px #111;paint-order:stroke fill;text-shadow:6px 6px 0 #111;transform:rotate(-3deg);animation:pop .7s .15s both}
+h1 span{display:block}
+h1 span+span{color:var(--r)}
+.name{margin:22px 0 8px;background:var(--b);color:#fff;border:5px solid #111;box-shadow:7px 7px 0 #111;padding:6px 20px;font-size:clamp(1.8rem,9vw,4rem);transform:rotate(2deg);animation:pop .7s .35s both}
+.date{font-size:clamp(1rem,4.4vw,1.5rem);margin:14px 0}
+.date i,.date svg{margin-right:6px}
+.cd{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:6px 0 20px}
+.cd div{background:#fff;border:4px solid #111;box-shadow:4px 4px 0 #111;min-width:66px;padding:6px 8px;line-height:1}
+.cd b{display:block;font-family:Bangers,Impact,sans-serif;font-size:1.9rem;font-weight:400}
+.cd small{font-size:.7rem;text-transform:uppercase}
+.cd.done{display:block}.cd.done div{display:inline-block;font-family:Bangers,Impact,sans-serif;font-size:1.6rem;padding:8px 18px;background:var(--r);color:#fff}
+.btn{font-family:Bangers,Impact,sans-serif;font-size:1.5rem;letter-spacing:.05em;padding:12px 26px;border:5px solid #111;background:var(--r);color:#fff;box-shadow:6px 6px 0 #111;cursor:pointer;transition:transform .12s,box-shadow .12s;animation:pulse 1.6s infinite}
+.btn:active{transform:translate(5px,5px);box-shadow:1px 1px 0 #111}
+.burst{position:absolute;right:-18px;top:14%;width:clamp(110px,26vw,190px);aspect-ratio:1;display:grid;place-items:center;background:var(--r);color:#fff;font-size:clamp(1.6rem,6vw,2.6rem);clip-path:polygon(50% 0,61% 20%,82% 8%,78% 32%,100% 38%,82% 55%,96% 78%,72% 76%,68% 100%,50% 84%,32% 100%,28% 76%,4% 78%,18% 55%,0 38%,22% 32%,18% 8%,39% 20%);animation:spin 8s linear infinite}
+.burst span{animation:spinr 8s linear infinite}
+.fl{position:absolute;color:#111;opacity:.85;animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-22px) rotate(15deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes pop{0%{transform:scale(0) rotate(-12deg);opacity:0}70%{transform:scale(1.12)}100%{opacity:1}}
+@keyframes pulse{50%{transform:scale(1.06)}}
+main{max-width:980px;margin:0 auto;padding:36px 16px 20px;display:grid;gap:34px}
+.panel{position:relative;background:var(--card);border:6px solid var(--line);box-shadow:9px 9px 0 var(--line);padding:30px 20px 24px;overflow:hidden;background-image:radial-gradient(var(--dot) 1.6px,transparent 1.8px);background-size:12px 12px}
+.panel:nth-child(odd){transform:rotate(-.8deg)}.panel:nth-child(even){transform:rotate(.8deg)}
+.cap{position:absolute;top:0;left:0;background:var(--y);color:#111;border-right:5px solid var(--line);border-bottom:5px solid var(--line);padding:4px 14px;font-size:1.15rem}
+.panel h2{margin:12px 0 14px;font-size:clamp(2rem,8vw,3.2rem);color:var(--r);text-shadow:2px 2px 0 var(--line)}
+.rv{opacity:0;transform:translateY(46px) scale(.94);transition:opacity .6s,transform .6s cubic-bezier(.2,1.4,.4,1)}
+.rv.in{opacity:1;transform:none}
+.bubble{position:relative;background:#fff;color:#111;border:4px solid #111;border-radius:26px;padding:16px 20px;font-size:clamp(1.05rem,4.2vw,1.4rem);max-width:520px;margin:0 0 30px}
+.bubble::after{content:"";position:absolute;left:34px;bottom:-26px;border:13px solid transparent;border-top:26px solid #111;border-bottom:0}
+.bubble::before{content:"";position:absolute;left:38px;bottom:-17px;border:9px solid transparent;border-top:18px solid #fff;border-bottom:0;z-index:2}
+.bubble.r{margin-left:auto}.bubble.r::after{left:auto;right:34px}.bubble.r::before{left:auto;right:38px}
+.hero{display:grid;gap:18px;grid-template-columns:150px 1fr;align-items:center}
+.avatar{width:150px;aspect-ratio:1;border-radius:50%;border:6px solid var(--line);background:conic-gradient(var(--r),var(--y),var(--b),var(--r));display:grid;place-items:center;font-size:4.2rem;color:#fff;box-shadow:5px 5px 0 var(--line);animation:fl 4s ease-in-out infinite}
+.stat{margin:10px 0}.stat label{display:flex;justify-content:space-between;font-size:1.05rem}
+.bar{height:22px;border:4px solid var(--line);background:#fff;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--g) 0 10px,#12a366 10px 20px);transition:width 1.6s cubic-bezier(.2,1,.3,1)}
+.in .bar i{width:var(--w)}
+.cakebox{text-align:center}
+.cake{position:relative;width:min(280px,80%);margin:56px auto 18px;height:130px}
+.cake .l{position:absolute;left:0;right:0;border:4px solid #111;border-radius:12px}
+.cake .l1{bottom:0;height:56px;background:var(--r)}
+.cake .l2{bottom:50px;height:48px;left:12%;right:12%;background:var(--y)}
+.cake .l3{bottom:92px;height:0}
+.cake .c{position:absolute;bottom:96px;width:12px;height:38px;background:var(--b);border:3px solid #111}
+.cake .c::before{content:"";position:absolute;left:50%;top:-26px;width:14px;height:24px;margin-left:-7px;background:var(--y);border:3px solid #111;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;animation:fk .35s infinite alternate;transform-origin:bottom}
+.cake.out .c::before{display:none}
+@keyframes fk{to{transform:scale(1,1.2) rotate(6deg)}}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.chip{flex:1 1 150px;background:var(--y);color:#111;border:4px solid #111;box-shadow:4px 4px 0 #111;padding:12px;text-align:center;font-size:1.05rem}
+.chip i,.chip svg{display:block;margin:0 auto 6px;font-size:1.7rem;color:var(--r);height:1.7rem}
+.end{text-align:center;padding:26px 16px 40px;font-size:1rem}
+.end .bang{display:block;font-size:clamp(1.8rem,8vw,3rem);color:var(--r);text-shadow:3px 3px 0 var(--line)}
+.end small{opacity:.8}
+@media(max-width:560px){.hero{grid-template-columns:1fr;justify-items:center}.hero>div:last-child{width:100%}.avatar{width:120px;font-size:3.3rem}.burst{right:-30px;top:6%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.bar i{width:var(--w)}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<button class="mute" id="mute" aria-label="Toggle music"><i class="fa-solid fa-volume-xmark off"></i><i class="fa-solid fa-volume-high on"></i></button>
+
+<header class="cover">
+  <i class="fa-solid fa-star fl" style="left:8%;top:12%;font-size:2rem"></i>
+  <i class="fa-solid fa-bolt fl" style="left:14%;bottom:12%;font-size:2.4rem;animation-delay:-2s"></i>
+  <i class="fa-solid fa-gift fl" style="right:12%;bottom:10%;font-size:2.2rem;animation-delay:-1s"></i>
+  <i class="fa-solid fa-star fl" style="left:44%;top:7%;font-size:1.4rem;animation-delay:-3s"></i>
+  <div class="burst bang"><span>POW!</span></div>
+  <div class="issue bang"><i class="fa-solid fa-book-open"></i> ISSUE #1 &bull; SPECIAL EDITION</div>
+  <h1 class="bang"><span>HAPPY</span><span>BIRTHDAY</span></h1>
+  <div class="name bang">WAIZ MANNAN</div>
+  <div class="date"><i class="fa-solid fa-cake-candles"></i> 20 December 2026</div>
+  <div class="cd" id="cd"></div>
+  <button class="btn" id="start"><i class="fa-solid fa-play"></i> START THE PARTY</button>
+</header>
+
+<main>
+  <section class="panel rv" id="p1">
+    <div class="cap bang">PANEL 1</div>
+    <h2 class="bang">Meanwhile, in the city&hellip;</h2>
+    <div class="bubble">Something EPIC is about to happen on 20 December!</div>
+    <div class="bubble r">Everyone get ready &mdash; a legend is leveling up! <i class="fa-solid fa-bolt"></i></div>
+  </section>
+
+  <section class="panel rv" id="p2">
+    <div class="cap bang">PANEL 2</div>
+    <h2 class="bang">Meet the Hero</h2>
+    <div class="hero">
+      <div class="avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+      <div>
+        <div class="bang" style="font-size:1.9rem">WAIZ MANNAN</div>
+        <div class="stat"><label><span>Smile Power</span><span>100%</span></label><div class="bar"><i style="--w:100%"></i></div></div>
+        <div class="stat"><label><span>Coolness</span><span>98%</span></label><div class="bar"><i style="--w:98%"></i></div></div>
+        <div class="stat"><label><span>Legend Level</span><span>MAX</span></label><div class="bar"><i style="--w:100%"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel rv cakebox" id="p3">
+    <div class="cap bang">PANEL 3</div>
+    <h2 class="bang">Make a Wish!</h2>
+    <div class="cake" id="cake">
+      <div class="l l2"></div><div class="l l1"></div>
+      <div class="c" style="left:26%"></div><div class="c" style="left:40%"></div><div class="c" style="left:54%"></div><div class="c" style="left:68%"></div>
+    </div>
+    <button class="btn" id="blow" style="animation:none"><i class="fa-solid fa-wind"></i> BLOW THE CANDLES</button>
+  </section>
+
+  <section class="panel rv" id="p4">
+    <div class="cap bang">PANEL 4</div>
+    <h2 class="bang">Hero Wishes</h2>
+    <div class="bubble">May this year bring big wins, loud laughs and zero boring days!</div>
+    <div class="chips">
+      <div class="chip"><i class="fa-solid fa-trophy"></i>Big Wins</div>
+      <div class="chip"><i class="fa-solid fa-face-laugh-beam"></i>Endless Smiles</div>
+      <div class="chip"><i class="fa-solid fa-rocket"></i>Epic Adventures</div>
+    </div>
+  </section>
+</main>
+
+<footer class="end rv">
+  <span class="bang">TO BE CONTINUED&hellip;</span>
+  Happy Birthday, Waiz! <i class="fa-solid fa-heart" style="color:var(--r)"></i><br>
+  <small>Made by Code With Zain</small>
+</footer>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+/* reveal on scroll */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+/* countdown to 20 Dec 2026 */
+var T=new Date(2026,11,20,0,0,0),cd=$('#cd');
+function tick(){
+  var n=new Date(),d=T-n;
+  if(d<=0){
+    var same=n.getFullYear()===2026&&n.getMonth()===11&&n.getDate()===20;
+    cd.className='cd done';
+    cd.innerHTML='<div>'+(same?'IT\u2019S TODAY! \uD83C\uDF89':'WHAT A PARTY IT WAS!')+'</div>';return;
+  }
+  var s=Math.floor(d/1000),v=[['Days',Math.floor(s/86400)],['Hrs',Math.floor(s%86400/3600)],['Min',Math.floor(s%3600/60)],['Sec',s%60]];
+  cd.innerHTML=v.map(function(x){return '<div><b>'+x[1]+'</b><small>'+x[0]+'</small></div>'}).join('');
+}
+tick();setInterval(tick,1000);
+
+/* confetti */
+var cv=$('#fx'),cx=cv.getContext('2d'),ps=[],run=false,W,H;
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs();addEventListener('resize',rs);
+var col=['#ff2e4d','#ffd400','#1e6bff','#19c37d','#fff','#ff8a00'];
+function confetti(n,x,y){
+  for(var i=0;i<n;i++)ps.push({x:x==null?Math.random()*W:x,y:y==null?-10:y,vx:(Math.random()-.5)*(y==null?4:12),vy:y==null?Math.random()*3+2:-Math.random()*11-3,s:Math.random()*8+5,c:col[i%col.length],r:Math.random()*6,vr:(Math.random()-.5)*.4,l:0});
+  if(!run){run=true;requestAnimationFrame(draw)}
+}
+function draw(){
+  cx.clearRect(0,0,W,H);
+  ps=ps.filter(function(p){return p.y<H+20&&p.l<400});
+  ps.forEach(function(p){p.l++;p.x+=p.vx;p.y+=p.vy;p.vy+=.18;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()});
+  if(ps.length)requestAnimationFrame(draw);else run=false;
+}
+
+/* comic words on tap */
+var W2=['POW!','BAM!','ZAP!','WOW!','BOOM!','YAY!'];
+function word(x,y){var e=document.createElement('div');e.className='word';e.textContent=W2[Math.floor(Math.random()*W2.length)];e.style.left=x+'px';e.style.top=y+'px';document.body.appendChild(e);setTimeout(function(){e.remove()},850)}
+addEventListener('pointerdown',function(e){if(e.target.closest('button'))return;word(e.clientX,e.clientY)});
+
+/* birthday tune (synthesized, no audio files) */
+var ac=null,playing=false,timer=null,mute=$('#mute');
+var N={C:261.63,D:293.66,E:329.63,F:349.23,G:392,A:440,B:466.16,H:523.25};
+var song=[['C',.75],['C',.25],['D',1],['C',1],['F',1],['E',2],['C',.75],['C',.25],['D',1],['C',1],['G',1],['F',2],['H',.75],['H',.25],['A',1],['F',1],['E',1],['D',2],['B',.75],['B',.25],['A',1],['F',1],['G',1],['F',2]];
+function tune(){
+  if(!playing||!ac)return;
+  var t=ac.currentTime+.05,t0=t,beat=.42;
+  song.forEach(function(n){
+    var o=ac.createOscillator(),g=ac.createGain(),d=n[1]*beat;
+    o.type='triangle';o.frequency.value=N[n[0]];o.connect(g);g.connect(ac.destination);
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.22,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+d*.95);
+    o.start(t);o.stop(t+d);t+=d;
+  });
+  timer=setTimeout(tune,(t-t0+.9)*1000);
+}
+function play(){
+  try{ac=new (window.AudioContext||window.webkitAudioContext)();}catch(e){return}
+  playing=true;mute.classList.add('show','playing');tune();
+}
+function stop(){
+  playing=false;clearTimeout(timer);mute.classList.remove('playing');
+  if(ac){ac.close();ac=null}
+}
+mute.addEventListener('click',function(){playing?stop():play()});
+
+$('#start').addEventListener('click',function(e){
+  if(!playing)play();
+  confetti(160,e.clientX,e.clientY);word(e.clientX,e.clientY);
+  $('#p1').scrollIntoView({behavior:'smooth'});
+});
+
+/* candles */
+var cake=$('#cake'),blow=$('#blow'),out=false;
+blow.addEventListener('click',function(e){
+  out=!out;cake.classList.toggle('out',out);
+  blow.innerHTML=out?'<i class="fa-solid fa-fire"></i> LIGHT AGAIN':'<i class="fa-solid fa-wind"></i> BLOW THE CANDLES';
+  if(out){confetti(220);word(e.clientX,e.clientY)}
+});
+})();
+</script>
+</body>
+</html>
